@@ -1,0 +1,20 @@
+{
+  "name": "veracode_api_py",
+  "package": "veracode_api_py",
+  "version": "1.0.0",
+  "title": "مكتبة veracode_api_py — مكتبة veracode_api_py للغة APL للغة APL",
+  "description": "مكتبة veracode_api_py للغة APL. كلمات عربية للغة APL تلف حزمة veracode_api_py.",
+  "entry": "veracode_api_py_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "veracode_api_py"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "veracode_api_py"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-veracode_api_py"
+}
