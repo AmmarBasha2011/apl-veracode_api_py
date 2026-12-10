@@ -3,7 +3,7 @@
  "package": "veracode_api_py",
  "version": "1.0.0",
  "title": "مكتبة veracode_api_py للغة APL",
- "description": "مكتبة veracode_api_py للغة APL. كلمات عربية للغة APL تلف حزمة veracode_api_py.",
+ "description": "التحكّم بمنصّة Veracode عبر واجهتها بأسماء عربية: التطبيقات والفحوص.",
  "entry": "veracode_api_py_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
